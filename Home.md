@@ -2,7 +2,7 @@
 
 ### prerequisite
 
-* HBase 
+* HBase running 
 * Maven
 
 ### Compile/Build Project
@@ -15,9 +15,13 @@ java -cp ./target/SparkHbaseProject-0.0.1-SNAPSHOT-jar-with-dependencies.jar fr.
 
 ### Adding Users
 
-java -cp ./target/SparkHbaseProject-0.0.1-SNAPSHOT-jar-with-dependencies.jar fr.finaxys.client.UsersTool add rowKey userName mail passwd 
+java -cp ./target/SparkHbaseProject-0.0.1-SNAPSHOT-jar-with-dependencies.jar fr.finaxys.client.UsersTool **add** rowKey userName mail passwd 
 
 _Exemple_
 
 java -cp ./target/SparkHbaseProject-0.0.1-SNAPSHOT-jar-with-dependencies.jar fr.finaxys.client.UsersTool add 111 "Mark" mark@gmail.com abc123
+
+### Listing Users
+
+java -cp ./target/SparkHbaseProject-0.0.1-SNAPSHOT-jar-with-dependencies.jar fr.finaxys.client.UsersTool **list**
 
